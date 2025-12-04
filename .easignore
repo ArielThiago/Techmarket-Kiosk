@@ -1,0 +1,46 @@
+# Ignore dependencies and build artifacts
+node_modules/
+**/node_modules/
+.expo/
+.expo-shared/
+android/.gradle/
+android/build/
+android/app/build/
+ios/Pods/
+ios/build/
+**/build/
+
+# VCS and IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets and large binary files
+*.jks
+*.keystore
+*.p12
+*.pem
+*.pfx
+*.log
+
+# Local env
+.env
+.env.*
+
+# Large media or local-only files
+*.mp4
+*.mov
+*.zip
+*.tar.gz
+
+# OneDrive or sync folders that may lock files
+**/OneDrive/**
+
+# Optional: ignore yarn/pnpm lock if you prefer (uncomment if desired)
+# yarn.lock
+# pnpm-lock.yaml
